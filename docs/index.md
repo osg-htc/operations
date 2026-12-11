@@ -43,6 +43,7 @@ Weekly Operations Meetings
 
 
 ### Meeting Minutes ###
+- [December 11, 2026](https://docs.google.com/document/d/126PfRpFwkb7uzNh2-Bi-Dsf4pelnAMs3IUq9MueNhMc/edit?usp=sharing)
 - [December 4, 2026](https://docs.google.com/document/d/1bYriQbM1Fb6nsXDI9Kb6qj8k5L8dJ46KP3AR7gw5Fho/edit?usp=sharing)
 - [November 20, 2026](https://docs.google.com/document/d/1jRAtdwRNHdIDv1ip_y9tPpKsjF2q3la0tYfAu2YrcQ4/edit?usp=sharing)
 - [November 6, 2026](https://docs.google.com/document/d/12SAI8-n3_p4mtg4dQlGSsbQnc9Xlw79sZj6udlv4W5U/edit?usp=sharing)
